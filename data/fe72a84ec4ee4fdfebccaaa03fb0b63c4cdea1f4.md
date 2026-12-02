@@ -58,7 +58,7 @@ Call log:
     - listitem:
       - link " Contact us":
         - /url: /contact_us
-    - listitem:  Logged in as Emmanuelle Hettinger
+    - listitem:  Logged in as Jude Welch
 - list:
   - listitem:
     - link "Home":
@@ -68,23 +68,23 @@ Call log:
 - list:
   - listitem:
     - heading "Your delivery address" [level=3]
-  - listitem: Mrs. Emmanuelle Hettinger
-  - listitem: Kerluke - Bahringer
-  - listitem: 63147 W 14th Street
-  - listitem: Suite 404
-  - listitem: West Raoulborough North Carolina 99288
+  - listitem: Mr. Jude Welch
+  - listitem: Lehner - Krajcik
+  - listitem: 11986 Grange Avenue
+  - listitem: Suite 243
+  - listitem: Kendrashire Wyoming 97527
   - listitem: United States
-  - listitem: "4509303202"
+  - listitem: "3478954453"
 - list:
   - listitem:
     - heading "Your billing address" [level=3]
-  - listitem: Mrs. Emmanuelle Hettinger
-  - listitem: Kerluke - Bahringer
-  - listitem: 63147 W 14th Street
-  - listitem: Suite 404
-  - listitem: West Raoulborough North Carolina 99288
+  - listitem: Mr. Jude Welch
+  - listitem: Lehner - Krajcik
+  - listitem: 11986 Grange Avenue
+  - listitem: Suite 243
+  - listitem: Kendrashire Wyoming 97527
   - listitem: United States
-  - listitem: "4509303202"
+  - listitem: "3478954453"
 - heading "Review Your Order" [level=2]
 - table:
   - rowgroup:
